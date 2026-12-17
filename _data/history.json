@@ -1354,5 +1354,23 @@
         "url": null
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "host": "Arado",
+    "talks": [
+      {
+        "title": "You might not need a (traditional) backend",
+        "speaker": "Matias Huhta",
+        "description": "In this series of \"You might not need X\" talks by Matias, we'll be exploring deploying modern frontend sites with less traditional backing services. Gone are the days of everything relying on a REST API you have to maintain yourself. Reject maintenance, embrace the platforms!",
+        "url": null
+      },
+      {
+        "title": "Declarative programming in Frontend",
+        "speaker": "Vincent Cantin",
+        "description": "Make your framework run your code, and it will do what you wrote. Teach it how to understand your code and it will help you more.",
+        "url": null
+      }
+    ]
   }
 ]
