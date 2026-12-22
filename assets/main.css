@@ -527,3 +527,14 @@ figcaption {
     max-width: 100px;
   }
 }
+
+.future-plans {
+  max-width: 80ch;
+  margin: auto;
+
+  p,
+  cite {
+    margin-bottom: 0.75em;
+    font-size: 1.5em;
+  }
+}
